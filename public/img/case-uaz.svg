@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="280" viewBox="0 0 360 280" role="img" aria-labelledby="title desc">
+  <title id="title">Плейсхолдер фото УАЗ Патриот</title>
+  <desc id="desc">Заменить на реальное фото УАЗ Патриот после ремонта</desc>
+  <rect width="360" height="280" rx="22" fill="#EAF1F8"/>
+  <path d="M54 168h252l-22-58H88z" fill="#FFFFFF"/>
+  <path d="M92 110h188l-26-42H120z" fill="#D3DEE9"/>
+  <circle cx="112" cy="190" r="26" fill="#1B3A6B"/>
+  <circle cx="248" cy="190" r="26" fill="#1B3A6B"/>
+  <circle cx="112" cy="190" r="9" fill="#FF6B1A"/>
+  <circle cx="248" cy="190" r="9" fill="#FF6B1A"/>
+  <path d="M82 142h196" stroke="#1B3A6B" stroke-width="8" stroke-linecap="round"/>
+  <text x="180" y="46" text-anchor="middle" fill="#1B3A6B" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Кейс: УАЗ Патриот</text>
+  <text x="180" y="244" text-anchor="middle" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">TODO: заменить на фото кейса</text>
+</svg>

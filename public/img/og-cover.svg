@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">OG-обложка ЛБ Моторс</title>
+  <desc id="desc">Плейсхолдер превью для соцсетей</desc>
+  <rect width="1200" height="630" fill="#F5F7FA"/>
+  <path d="M0 470h1200v160H0z" fill="#1B3A6B"/>
+  <circle cx="990" cy="120" r="210" fill="#FF6B1A" opacity=".16"/>
+  <rect x="82" y="78" width="136" height="136" rx="32" fill="#1B3A6B"/>
+  <text x="150" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="800">ЛБ</text>
+  <text x="260" y="132" fill="#1A1A1A" font-family="Manrope, Inter, Arial, sans-serif" font-size="56" font-weight="800">ЛБ Моторс</text>
+  <text x="86" y="306" fill="#1A1A1A" font-family="Manrope, Inter, Arial, sans-serif" font-size="62" font-weight="800">Автосервис в Химках</text>
+  <text x="86" y="382" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="600">Цена согласуется до работ · рейтинг 4.9</text>
+  <text x="86" y="552" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800">Диагностика · ремонт · шиномонтаж · кузов</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
+  <title id="title">Плейсхолдер фото бокса ЛБ Моторс</title>
+  <desc id="desc">Заменить на реальное фото ремонтного бокса автосервиса в Химках</desc>
+  <rect width="640" height="520" rx="24" fill="#EAF1F8"/>
+  <path d="M58 394h524v64H58z" fill="#D3DEE9"/>
+  <path d="M96 160h448v238H96z" fill="#FFFFFF"/>
+  <path d="M118 184h404v190H118z" fill="#CED9E6"/>
+  <path d="M146 280h348" stroke="#1B3A6B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M188 320h264" stroke="#FF6B1A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M202 374h236" stroke="#6B7280" stroke-width="8" stroke-linecap="round"/>
+  <rect x="154" y="88" width="332" height="66" rx="16" fill="#1B3A6B"/>
+  <text x="320" y="129" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Фото бокса ЛБ Моторс</text>
+  <text x="320" y="448" text-anchor="middle" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="600">TODO: заменить на реальное фото сервиса</text>
+</svg>

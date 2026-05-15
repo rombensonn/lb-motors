@@ -1,0 +1,32 @@
+{
+  "name": "lb-motors-landing",
+  "version": "1.0.0",
+  "description": "Production-ready landing page and lead API for LB Motors auto repair service in Khimki.",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "nodemon server/index.js",
+    "start": "node server/index.js",
+    "check": "node --check server/index.js && node --check public/js/main.js"
+  },
+  "keywords": [
+    "landing",
+    "auto-repair",
+    "express",
+    "lb-motors"
+  ],
+  "author": "LB Motors",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
